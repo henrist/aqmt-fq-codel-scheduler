@@ -1,5 +1,8 @@
 # fq_codel scheduler for aqmt
 
+> **Moved to [`schedulers/fq-codel`](https://github.com/henrist/aqmt/tree/master/schedulers/fq-codel) in
+> [aqmt](https://github.com/henrist/aqmt).** This repository is no longer updated.
+
 This repository contains the fq_codel scheduler from Linux patched so
 it can be used with https://github.com/henrist/aqmt
 
